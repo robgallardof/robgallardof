@@ -634,8 +634,8 @@
           }
         },
         {
-          "title": "Rivet",
-          "href": "https://github.com/robgallardof/rivet",
+          "title": "Rivest",
+          "href": "https://github.com/robgallardof/rivest",
           "icon": "lucide-terminal",
           "kicker": {
             "en": "Desktop API client",
