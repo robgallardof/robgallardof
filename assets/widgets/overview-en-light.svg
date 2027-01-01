@@ -5,7 +5,7 @@
   <text x="36" y="56" style="font-size:20px;font-weight:800" fill="url(#brand)">GitHub overview</text>
   <text x="1164" y="56" text-anchor="end" style="font-size:12px" fill="#57606a">updated daily by GitHub Actions</text>
   <rect x="36" y="80" width="116" height="92" rx="14" fill="rgba(15,23,42,0.05)" stroke="#d8dee8"/><text x="52" y="128" style="font-size:32px;font-weight:800" fill="url(#brand)">30</text><text x="52" y="154" style="font-size:12.5px" fill="#57606a">public repos</text>
-  <rect x="164" y="80" width="116" height="92" rx="14" fill="rgba(15,23,42,0.05)" stroke="#d8dee8"/><text x="180" y="128" style="font-size:32px;font-weight:800" fill="url(#brand)">8</text><text x="180" y="154" style="font-size:12.5px" fill="#57606a">years on GitHub</text>
+  <rect x="164" y="80" width="116" height="92" rx="14" fill="rgba(15,23,42,0.05)" stroke="#d8dee8"/><text x="180" y="128" style="font-size:32px;font-weight:800" fill="url(#brand)">9</text><text x="180" y="154" style="font-size:12.5px" fill="#57606a">years on GitHub</text>
   <rect x="292" y="80" width="116" height="92" rx="14" fill="rgba(15,23,42,0.05)" stroke="#d8dee8"/><text x="308" y="128" style="font-size:32px;font-weight:800" fill="url(#brand)">7</text><text x="308" y="154" style="font-size:12.5px" fill="#57606a">languages</text>
   <text x="36" y="202" style="font-size:13px;font-weight:700" fill="#0f172a">Languages across my repositories</text>
   <rect x="36" y="214" width="356" height="10" rx="5" fill="#eef1f6"/>
